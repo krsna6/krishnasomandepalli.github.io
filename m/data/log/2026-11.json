@@ -214,6 +214,30 @@
    "reps": 10,
    "weight_lb": 60,
    "note": "bench at one notch incline (his words); weight per hand per his usual convention"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Dips",
+   "sets": 1,
+   "reps": 12,
+   "weight_lb": 0,
+   "note": "bodyweight (his report), first set"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Dips",
+   "sets": 1,
+   "reps": 12,
+   "weight_lb": 35,
+   "note": "added weight worn down at the waist, i.e. belt (his words) - settles the plate-position question for today"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Dips",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 45,
+   "note": "added weight, to failure (his words); he noted 'took a lot of breaks in the middle'"
   }
  ],
  "sessions": [
@@ -913,6 +937,28 @@
    "duration": "57:32",
    "active_cal": 323,
    "total_cal": 401
+  },
+  {
+   "date": "2026-11-29",
+   "kind": "strength",
+   "summary": "chest and arms day (mid-workout report)",
+   "source": "his report",
+   "note": "Sent mid-workout ('Then so far'); more exercises may follow. He didn't name the day; dips plus last session's skipped triceps suggest chest and arms. Breaks noted verbatim - sets were not back to back.",
+   "his_notes": "Back in NYC, back to workout. Warmup: decline ab work, feet on a 2-feet block thing, facing downward (his words). Then so far: 'Body weight chest dips - 12 reps; 35lb weighted down at waist - 12 reps; 45lb - 10 reps to failure. Took a lot of breaks in the middle'",
+   "exercises": [
+    {
+     "name": "Decline ab warmup",
+     "reported": "feet on a 2-feet block thing, facing downward (his words); no reps given",
+     "in_log": false,
+     "missing": "reps; exact movement and equipment (a decline ab variation, not in the map)"
+    },
+    {
+     "name": "Chest dips",
+     "reported": "bodyweight 12; 35 lb down at waist x12; 45 lb x10 to failure; 'took a lot of breaks in the middle' (his words)",
+     "in_log": true,
+     "exercise": "Dips"
+    }
+   ]
   }
  ]
 }
