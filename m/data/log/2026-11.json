@@ -1005,10 +1005,10 @@
   {
    "date": "2026-11-29",
    "kind": "strength",
-   "summary": "chest and arms day (mid-workout report)",
-   "source": "his report",
-   "note": "Sent mid-workout ('Then so far'); more exercises may follow. He didn't name the day; dips plus last session's skipped triceps suggest chest and arms. Breaks noted verbatim - sets were not back to back.",
-   "his_notes": "Back in NYC, back to workout. Warmup: decline ab work, feet on a 2-feet block thing, facing downward (his words). Then so far: 'Body weight chest dips - 12 reps; 35lb weighted down at waist - 12 reps; 45lb - 10 reps to failure. Took a lot of breaks in the middle'. Then: 'Romanian deadlifts I think they're called - did with dumbbells with each arm weight of 45x10: 50x10; 55x10'. Then: 'farmer walks - 40 step pairs each arm kettle bell 35 then 80 step pairs 55. Calf raises machine - plates on each side - 35x10; 45x10; 55x10. Added some abs hanging leg raises, hanging leg folds and then like 20 reps ab pull down on the machine with the notch heavy at 75'",
+   "summary": "mixed full-body day (dips, RDLs, farmer walks, calves, abs)",
+   "source": "his report + Apple Watch photo",
+   "note": "Sent mid-workout ('Then so far'); more exercises may follow. He didn't name the day; dips plus last session's skipped triceps suggest chest and arms. Breaks noted verbatim - sets were not back to back. Watch Summary screen photo (workout ended): 1:41:50, 567 active cal, 705 total cal; average HR line was cut off in the photo, not recorded. Session treated as finished.",
+   "his_notes": "Back in NYC, back to workout. Warmup: decline ab work, feet on a 2-feet block thing, facing downward (his words). Then so far: 'Body weight chest dips - 12 reps; 35lb weighted down at waist - 12 reps; 45lb - 10 reps to failure. Took a lot of breaks in the middle'. Then: 'Romanian deadlifts I think they're called - did with dumbbells with each arm weight of 45x10: 50x10; 55x10'. Then: 'farmer walks - 40 step pairs each arm kettle bell 35 then 80 step pairs 55. Calf raises machine - plates on each side - 35x10; 45x10; 55x10. Added some abs hanging leg raises, hanging leg folds and then like 20 reps ab pull down on the machine with the notch heavy at 75'. Watch summary photo: 1:41:50, 567 active, 705 total (average HR cut off in the photo)",
    "exercises": [
     {
      "name": "Decline ab warmup",
@@ -1052,7 +1052,10 @@
      "in_log": false,
      "missing": "weights are machine notches, not lb; movement matches 'Cable crunch' via its 'ab pull-downs' alias, kept diary-only over units"
     }
-   ]
+   ],
+   "duration": "1:41:50",
+   "active_cal": 567,
+   "total_cal": 705
   }
  ]
 }
