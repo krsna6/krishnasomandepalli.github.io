@@ -238,6 +238,30 @@
    "reps": 10,
    "weight_lb": 45,
    "note": "added weight, to failure (his words); he noted 'took a lot of breaks in the middle'"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Romanian deadlift",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 45,
+   "note": "dumbbells, weight per hand (his words); he named it 'Romanian deadlifts I think they're called' - his hedge kept"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Romanian deadlift",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 50,
+   "note": "dumbbells, weight per hand"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Romanian deadlift",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 55,
+   "note": "dumbbells, weight per hand"
   }
  ],
  "sessions": [
@@ -944,7 +968,7 @@
    "summary": "chest and arms day (mid-workout report)",
    "source": "his report",
    "note": "Sent mid-workout ('Then so far'); more exercises may follow. He didn't name the day; dips plus last session's skipped triceps suggest chest and arms. Breaks noted verbatim - sets were not back to back.",
-   "his_notes": "Back in NYC, back to workout. Warmup: decline ab work, feet on a 2-feet block thing, facing downward (his words). Then so far: 'Body weight chest dips - 12 reps; 35lb weighted down at waist - 12 reps; 45lb - 10 reps to failure. Took a lot of breaks in the middle'",
+   "his_notes": "Back in NYC, back to workout. Warmup: decline ab work, feet on a 2-feet block thing, facing downward (his words). Then so far: 'Body weight chest dips - 12 reps; 35lb weighted down at waist - 12 reps; 45lb - 10 reps to failure. Took a lot of breaks in the middle'. Then: 'Romanian deadlifts I think they're called - did with dumbbells with each arm weight of 45x10: 50x10; 55x10'",
    "exercises": [
     {
      "name": "Decline ab warmup",
@@ -957,6 +981,12 @@
      "reported": "bodyweight 12; 35 lb down at waist x12; 45 lb x10 to failure; 'took a lot of breaks in the middle' (his words)",
      "in_log": true,
      "exercise": "Dips"
+    },
+    {
+     "name": "Romanian deadlift",
+     "reported": "Romanian deadlifts I think they're called - dumbbells, each arm 45x10; 50x10; 55x10 (his words, hedge kept)",
+     "in_log": true,
+     "exercise": "Romanian deadlift"
     }
    ]
   }
