@@ -262,6 +262,46 @@
    "reps": 10,
    "weight_lb": 55,
    "note": "dumbbells, weight per hand"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Farmer walk",
+   "sets": 1,
+   "reps": 40,
+   "weight_lb": 35,
+   "note": "reps are step pairs (his words); kettlebell per hand"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Farmer walk",
+   "sets": 1,
+   "reps": 80,
+   "weight_lb": 55,
+   "note": "reps are step pairs (his words); kettlebell per hand"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Calf raise",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 35,
+   "note": "machine, plates on each side (his words); weight per side"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Calf raise",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 45,
+   "note": "machine, plates on each side; weight per side"
+  },
+  {
+   "date": "2026-11-29",
+   "exercise": "Calf raise",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 55,
+   "note": "machine, plates on each side; weight per side"
   }
  ],
  "sessions": [
@@ -968,7 +1008,7 @@
    "summary": "chest and arms day (mid-workout report)",
    "source": "his report",
    "note": "Sent mid-workout ('Then so far'); more exercises may follow. He didn't name the day; dips plus last session's skipped triceps suggest chest and arms. Breaks noted verbatim - sets were not back to back.",
-   "his_notes": "Back in NYC, back to workout. Warmup: decline ab work, feet on a 2-feet block thing, facing downward (his words). Then so far: 'Body weight chest dips - 12 reps; 35lb weighted down at waist - 12 reps; 45lb - 10 reps to failure. Took a lot of breaks in the middle'. Then: 'Romanian deadlifts I think they're called - did with dumbbells with each arm weight of 45x10: 50x10; 55x10'",
+   "his_notes": "Back in NYC, back to workout. Warmup: decline ab work, feet on a 2-feet block thing, facing downward (his words). Then so far: 'Body weight chest dips - 12 reps; 35lb weighted down at waist - 12 reps; 45lb - 10 reps to failure. Took a lot of breaks in the middle'. Then: 'Romanian deadlifts I think they're called - did with dumbbells with each arm weight of 45x10: 50x10; 55x10'. Then: 'farmer walks - 40 step pairs each arm kettle bell 35 then 80 step pairs 55. Calf raises machine - plates on each side - 35x10; 45x10; 55x10. Added some abs hanging leg raises, hanging leg folds and then like 20 reps ab pull down on the machine with the notch heavy at 75'",
    "exercises": [
     {
      "name": "Decline ab warmup",
@@ -987,6 +1027,30 @@
      "reported": "Romanian deadlifts I think they're called - dumbbells, each arm 45x10; 50x10; 55x10 (his words, hedge kept)",
      "in_log": true,
      "exercise": "Romanian deadlift"
+    },
+    {
+     "name": "Farmer walk",
+     "reported": "40 step pairs, kettlebell 35 each arm; then 80 step pairs, 55 (his words)",
+     "in_log": true,
+     "exercise": "Farmer walk"
+    },
+    {
+     "name": "Calf raise",
+     "reported": "calf raises machine - plates on each side - 35x10; 45x10; 55x10 (his words)",
+     "in_log": true,
+     "exercise": "Calf raise"
+    },
+    {
+     "name": "Hanging leg raises + hanging leg folds",
+     "reported": "'added some abs hanging leg raises, hanging leg folds' - no reps given",
+     "in_log": false,
+     "missing": "reps and set count"
+    },
+    {
+     "name": "Ab pull-downs, machine",
+     "reported": "like 20 reps at notch 75, heavy (his words)",
+     "in_log": false,
+     "missing": "weights are machine notches, not lb; movement matches 'Cable crunch' via its 'ab pull-downs' alias, kept diary-only over units"
     }
    ]
   }
