@@ -1056,6 +1056,52 @@
    "duration": "1:41:50",
    "active_cal": 567,
    "total_cal": 705
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "strength",
+   "summary": "back day (in progress)",
+   "source": "his report + mid-workout Apple Watch photo",
+   "note": "His words: 'not as intense but went heavy on five sets of exercises'. All loads are machine notches or unspecified units, so the whole day is diary-only (units must be lb for the strict log). Abs at the start: the AthleanX app workout, 5-6 min (his usual 6 Pack Promise warmup). Watch photo taken at a restaurant table with food: timer still running at 70:54.65, 403 active cal, 498 total cal, HR 113 at the photo moment - mid-workout read, NOT a summary, session not marked finished.",
+   "his_notes": "Back day today - not as intense but went heavy on five sets of exercises. Medium wide grip palms facing inward lat pulldowns - 100x10; 120x10; 140x10 on the notch. Seated machine rows, but when going forward switch to one arm alternates and slowly release - notch 55x10; 70x10; 80x10. Chest supported shoulder rows I think they're called but targeting upper back between shoulder blades - went heavy - few reps of 80lb plate and then 20 reps on 70 lb plate. Machine seated is lateral hammer rows I forgot the name - each side - 45x10; 70x12. Lightweight but seated pull downs close grip targeting lower lats - 55x30. Face pulls super light maybe machine notch 10 - 20 reps. Abs at the start the athleanx workout for 5-6 mins. Watch photo (at a table with food, timer still running): 70:54.65, 403 active, 498 total, HR 113 at photo moment",
+   "exercises": [
+    {
+     "name": "Lat pulldowns, medium wide grip palms inward",
+     "reported": "100x10; 120x10; 140x10 on the notch",
+     "in_log": false,
+     "missing": "not in the exercise map; weights are machine notches, not lb"
+    },
+    {
+     "name": "Seated machine rows with one-arm alternating release",
+     "reported": "notch 55x10; 70x10; 80x10 - switching to one-arm alternates on the forward phase, slow release (his description)",
+     "in_log": false,
+     "missing": "not in the exercise map; notch units"
+    },
+    {
+     "name": "Chest-supported rows targeting upper back ('shoulder rows I think they're called')",
+     "reported": "went heavy - a few reps at 80 lb plate, then 20 reps on 70 lb plate (his words; 'few' not counted, name hedge kept)",
+     "in_log": false,
+     "missing": "not in the exercise map (same unnamed chest-supported row as Nov 22); exact rep count at 80 lb; whether the plate numbers are lb as stated - he did say 'lb plate' here"
+    },
+    {
+     "name": "Machine seated iso-lateral hammer rows (name forgotten)",
+     "reported": "each side 45x10; 70x12 (his words; 'is lateral' = iso-lateral, name forgotten)",
+     "in_log": false,
+     "missing": "exercise name unknown; units unstated"
+    },
+    {
+     "name": "Seated close-grip pulldowns, lower lats, lightweight",
+     "reported": "55x30 (his words)",
+     "in_log": false,
+     "missing": "not in the exercise map; units unstated (lightweight machine)"
+    },
+    {
+     "name": "Face pulls",
+     "reported": "super light, maybe machine notch 10, 20 reps (his words)",
+     "in_log": false,
+     "missing": "notch units, not lb (movement matches map's 'Face pull', kept diary-only over units)"
+    }
+   ]
   }
  ]
 }
