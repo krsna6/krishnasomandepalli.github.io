@@ -1,15 +1,109 @@
 {
  "month": "2026-12",
- "entries": [],
+ "entries": [
+  {
+   "date": "2026-12-02",
+   "exercise": "Biceps curl",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 27.5,
+   "note": "alternating arms, chest supported, 10 reps each side (his words); weight per dumbbell"
+  },
+  {
+   "date": "2026-12-02",
+   "exercise": "Bench press",
+   "sets": 1,
+   "reps": 25,
+   "weight_lb": 95,
+   "note": "close grip, targeting triceps (his words); 45 lb bar plus a 25 lb plate per side = 95 lb (his numbers); 25 reps total, set count not specified"
+  },
+  {
+   "date": "2026-12-02",
+   "exercise": "Biceps curl",
+   "sets": 1,
+   "reps": 15,
+   "weight_lb": 25,
+   "note": "standing alternating arms, 'curl up and then rotate arm and bring it down' (his words); 15 reps each side, weight per dumbbell"
+  },
+  {
+   "date": "2026-12-02",
+   "exercise": "Hanging leg raise",
+   "sets": 1,
+   "reps": 25,
+   "weight_lb": 0,
+   "note": "his 'hanging leg folds' (matches the map's 'hanging leg fold-ins' alias); bodyweight"
+  }
+ ],
  "sessions": [
   {
    "date": "2026-12-02",
    "kind": "strength",
-   "summary": "arms day planned (in progress)",
+   "summary": "arms day (in progress)",
    "source": "mid-workout Apple Watch photo",
-   "note": "Watch photo only, no exercise report yet. Mid-workout read at 12:32 ET: 1:32:33 elapsed, 513 active cal, 638 total cal, HR 114 at the photo moment. Not a summary screen - session in progress, no duration or calorie fields set.",
-   "his_notes": "No message; watch photo at 12:32 ET: 1:32:33, 513 active, 638 total, HR 114 at the photo moment",
-   "exercises": []
+   "note": "Watch photo only, no exercise report yet. Mid-workout read at 12:32 ET: 1:32:33 elapsed, 513 active cal, 638 total cal, HR 114 at the photo moment. Not a summary screen - session in progress, no duration or calorie fields set. Exercises reported after the watch photo. Linked where the map and lb allow: the two dumbbell curl variants to 'Biceps curl', close-grip flat bench to 'Bench press' (95 lb by his numbers), hanging leg folds to 'Hanging leg raise'. Preacher machine, hammer curls, rope work and 'oullups' stay diary-only (not in map, unknown movement, or notch units).",
+   "his_notes": "No message; watch photo at 12:32 ET: 1:32:33, 513 active, 638 total, HR 114 at the photo moment. Arms day report: seated machine preacher curls - 70 plate x10 with a lot of breaks, then 60 plate x10, then alternating arms chest supported dumbbell 27.5 lb 10 reps each side. Close grip flat bench press targeting triceps - 25 reps total with bar 45 and 25x2 plates. Seated lateral hammer curls - 25x10; 27.5x10; 30x10. Tricep pulldown on machine w rope - 10 reps each of 25; 35 and 42.5 notches. Standing alternating arms curl up and then rotate arm and bring it down - 15 reps each side 25 lb. Triceps standing rope oullups - low weight but controlled - went up to 20 on notch. Abs - warmup with a height and then hanging leg folds 25 reps. Heavy 80 notch ab pull downs - 20 reps",
+   "exercises": [
+    {
+     "name": "Seated machine preacher curls",
+     "reported": "70 plate x10 with a lot of breaks; then 60 plate x10 (his words)",
+     "in_log": false,
+     "missing": "preacher curl not in the exercise map; whether 70/60 plate is lb or machine numbering"
+    },
+    {
+     "name": "Biceps curl",
+     "reported": "alternating arms chest supported dumbbell 27.5 lb, 10 reps each side (his words)",
+     "in_log": true,
+     "exercise": "Biceps curl"
+    },
+    {
+     "name": "Bench press",
+     "reported": "close grip flat bench press targeting triceps - 25 reps total, bar 45 and 25x2 plates (his words; 95 lb total)",
+     "in_log": true,
+     "exercise": "Bench press"
+    },
+    {
+     "name": "Seated lateral hammer curls",
+     "reported": "25x10; 27.5x10; 30x10 (his words)",
+     "in_log": false,
+     "missing": "hammer curls not in the exercise map (other agent adds)"
+    },
+    {
+     "name": "Tricep pulldown on machine with rope",
+     "reported": "10 reps each of 25; 35 and 42.5 notches (his words)",
+     "in_log": false,
+     "missing": "notch units, not lb"
+    },
+    {
+     "name": "Biceps curl",
+     "reported": "standing alternating arms curl up and then rotate arm and bring it down - 15 reps each side 25 lb (his words)",
+     "in_log": true,
+     "exercise": "Biceps curl"
+    },
+    {
+     "name": "Triceps standing rope 'oullups'",
+     "reported": "low weight but controlled - went up to 20 on notch (his words, 'oullups' kept verbatim)",
+     "in_log": false,
+     "missing": "what the movement is ('oullups' verbatim); notch units"
+    },
+    {
+     "name": "Abs warmup 'with a height'",
+     "reported": "warmup with a height (his words, unclear)",
+     "in_log": false,
+     "missing": "what the movement/equipment is; reps"
+    },
+    {
+     "name": "Hanging leg raise",
+     "reported": "hanging leg folds 25 reps (his words)",
+     "in_log": true,
+     "exercise": "Hanging leg raise"
+    },
+    {
+     "name": "Ab pull-downs, heavy",
+     "reported": "80 notch, 20 reps (his words)",
+     "in_log": false,
+     "missing": "notch units, not lb; movement matches 'Cable crunch' via alias, kept diary-only over units"
+    }
+   ]
   }
  ]
 }
