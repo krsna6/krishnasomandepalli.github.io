@@ -48,6 +48,14 @@
    "reps": 5,
    "weight_lb": 52.5,
    "note": "52.5 lb in each hand (his words); alternating legs, per-leg vs total not specified; breaks kept verbatim"
+  },
+  {
+   "date": "2026-12-04",
+   "exercise": "Bulgarian split squat",
+   "sets": 1,
+   "reps": 3,
+   "weight_lb": 50,
+   "note": "final Bulgarian set, back down to 50 lb per hand (his words); 'and that's it' - he closed the movement; per-leg vs total not specified"
   }
  ],
  "sessions": [
@@ -127,11 +135,11 @@
    "summary": "leg day (in progress)",
    "source": "his report",
    "note": "'Just started - targeting heavy' (his words). First leg day since Nov 21 (two weeks). He reports in order; more to follow.",
-   "his_notes": "Just started - targeting heavy - bulg splits alternating legs - each arm weight 50x10; then 52.5x5 - too a lot of breaks in between ('too a lot of' kept verbatim)",
+   "his_notes": "Just started - targeting heavy - bulg splits alternating legs - each arm weight 50x10; then 52.5x5 - too a lot of breaks in between ('too a lot of' kept verbatim) ; then 3 more reps at 50 and that's it (his words, verbatim)",
    "exercises": [
     {
      "name": "Bulgarian split squat",
-     "reported": "alternating legs, each arm 50x10; then 52.5x5; 'too a lot of breaks in between' (his words)",
+     "reported": "alternating legs, each arm 50x10; then 52.5x5; 'too a lot of breaks in between' (his words) ; then 3 more at 50, 'and that's it'",
      "in_log": true,
      "exercise": "Bulgarian split squat"
     }
