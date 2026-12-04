@@ -64,7 +64,7 @@
    "reps": 7,
    "weight_lb": 125,
    "unmapped": true,
-   "note": "warmup: 45 bar + 40 plate each side (his words, 125 lb computed); 'barbell hip hinges movement' verbatim - could be Romanian deadlift (alias 'hip hinge deadlift') or bar hip thrust; not linked per matching rules"
+   "note": "warmup: 45 bar + 40 plate each side (125 lb computed); his words verbatim - could be RDL (alias 'hip hinge deadlift') or hip thrust; left unlinked"
   },
   {
    "date": "2026-12-04",
@@ -72,7 +72,8 @@
    "sets": 1,
    "reps": 23,
    "unmapped": true,
-   "note": "'then 23 reps at 45' verbatim - what 45 means not stated (45 plates per side would be 135 lb; 45 lb total impossible after warmup); weight left unrecorded, never guessed"
+   "note": "'then 23 reps at 45' verbatim; he confirmed 135 lb total ('Correct 135 tot') = 45 bar + 45 plate per side",
+   "weight_lb": 135
   }
  ],
  "sessions": [
@@ -152,7 +153,7 @@
    "summary": "leg day (in progress)",
    "source": "his report",
    "note": "'Just started - targeting heavy' (his words). First leg day since Nov 21 (two weeks). He reports in order; more to follow.",
-   "his_notes": "Just started - targeting heavy - bulg splits alternating legs - each arm weight 50x10; then 52.5x5 - too a lot of breaks in between ('too a lot of' kept verbatim) ; then 3 more reps at 50 and that's it (his words, verbatim) ; Then - barbell hip hinges movement - 45 bar and 40 plate each side 7 reps warmup then 23 reps at 45 (verbatim)",
+   "his_notes": "Just started - targeting heavy - bulg splits alternating legs - each arm weight 50x10; then 52.5x5 - too a lot of breaks in between ('too a lot of' kept verbatim) ; then 3 more reps at 50 and that's it (his words, verbatim) ; Then - barbell hip hinges movement - 45 bar and 40 plate each side 7 reps warmup then 23 reps at 45 (verbatim) ; he confirmed the 23 reps were 135 total",
    "exercises": [
     {
      "name": "Bulgarian split squat",
@@ -162,7 +163,7 @@
     },
     {
      "name": "Barbell hip hinges",
-     "reported": "45 bar + 40 plate each side x7 warmup, then 23 reps 'at 45' (his words, meaning of 45 unstated)",
+     "reported": "45 bar + 40 plate each side x7 warmup, then 23 reps at 135 total (45 plate per side, confirmed by him)",
      "in_log": true,
      "unmapped": true
     }
