@@ -153,7 +153,7 @@
    "summary": "leg day (in progress)",
    "source": "his report",
    "note": "'Just started - targeting heavy' (his words). First leg day since Nov 21 (two weeks). He reports in order; more to follow.",
-   "his_notes": "Just started - targeting heavy - bulg splits alternating legs - each arm weight 50x10; then 52.5x5 - too a lot of breaks in between ('too a lot of' kept verbatim) ; then 3 more reps at 50 and that's it (his words, verbatim) ; Then - barbell hip hinges movement - 45 bar and 40 plate each side 7 reps warmup then 23 reps at 45 (verbatim) ; he confirmed the 23 reps were 135 total ; Leg ext mahchine 100 notch - 40 reps (verbatim, 'mahchine' his typo) ; Then doing leg presses on the machine - each plate - 45x12; 90x20 (verbatim)",
+   "his_notes": "Just started - targeting heavy - bulg splits alternating legs - each arm weight 50x10; then 52.5x5 - too a lot of breaks in between ('too a lot of' kept verbatim) ; then 3 more reps at 50 and that's it (his words, verbatim) ; Then - barbell hip hinges movement - 45 bar and 40 plate each side 7 reps warmup then 23 reps at 45 (verbatim) ; he confirmed the 23 reps were 135 total ; Leg ext mahchine 100 notch - 40 reps (verbatim, 'mahchine' his typo) ; Then doing leg presses on the machine - each plate - 45x12; 90x20 (verbatim) ; And then leg raises 40, ab pull downs 40 with machine notch 72.5 (verbatim)",
    "exercises": [
     {
      "name": "Bulgarian split squat",
@@ -178,6 +178,17 @@
      "reported": "each plate 45x12; 90x20 (verbatim; plate-per-side load, sled weight unknown - kept out of strict log like the Oct wide-stance leg press)",
      "in_log": false,
      "exercise": "Leg press"
+    },
+    {
+     "name": "leg raises",
+     "reported": "40 reps (verbatim; no qualifier - could be hanging/lying/captain's chair; map only has 'Hanging leg raise' so left unlinked)",
+     "in_log": false
+    },
+    {
+     "name": "ab pull downs",
+     "reported": "40 reps at machine notch 72.5 (notch units, diary-only)",
+     "in_log": false,
+     "exercise": "Cable crunch"
     }
    ]
   }
