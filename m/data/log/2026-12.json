@@ -74,6 +74,22 @@
    "unmapped": true,
    "note": "'then 23 reps at 45' verbatim; he confirmed 135 lb total ('Correct 135 tot') = 45 bar + 45 plate per side",
    "weight_lb": 135
+  },
+  {
+   "date": "2026-12-05",
+   "exercise": "Incline dumbbell press",
+   "sets": 2,
+   "reps": 10,
+   "weight_lb": 60,
+   "note": "one notch incline; '10 reps of 60x2' read as 2 sets of 10 per hand (his AxB convention); breaks between reps kept verbatim"
+  },
+  {
+   "date": "2026-12-05",
+   "exercise": "Incline dumbbell press",
+   "sets": 2,
+   "reps": 10,
+   "weight_lb": 65,
+   "note": "one notch incline; 2 sets of 10 per hand; breaks between reps (his words)"
   }
  ],
  "sessions": [
@@ -206,6 +222,27 @@
    "duration": "86:59.89",
    "active_cal": 592,
    "total_cal": 709
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "strength",
+   "summary": "chest day (in progress)",
+   "source": "his report",
+   "note": "Swim lesson 30 min first (cardio, unlinked per rules). Then incline press. 'Wdyt' - he asked for a read.",
+   "his_notes": "Sw lesson 30 mins. Then - slight incline press - one notch up that is - 10 reps of 60x2; 10 reps of 65x2 - with breaks between reps (verbatim)",
+   "exercises": [
+    {
+     "name": "Swim lesson",
+     "reported": "30 mins (cardio, no stroke named - unlinked, not counted)",
+     "in_log": false
+    },
+    {
+     "name": "slight incline press, one notch up",
+     "reported": "10 reps of 60x2; 10 reps of 65x2, breaks between reps (verbatim; per hand per convention)",
+     "in_log": true,
+     "exercise": "Incline dumbbell press"
+    }
+   ]
   }
  ]
 }
