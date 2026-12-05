@@ -90,6 +90,30 @@
    "reps": 10,
    "weight_lb": 65,
    "note": "one notch incline; 10 reps at 65 per hand - '65x2' meant two dumbbells, one set (he clarified); breaks between reps"
+  },
+  {
+   "date": "2026-12-05",
+   "exercise": "Decline bench press",
+   "sets": 1,
+   "reps": 13,
+   "weight_lb": 135,
+   "note": "his words '45 bar - and then plates 45x13'; 135 total inferred as 45 bar + 45 plate per side (unconfirmed)"
+  },
+  {
+   "date": "2026-12-05",
+   "exercise": "Decline bench press",
+   "sets": 1,
+   "reps": 5,
+   "weight_lb": 145,
+   "note": "'50x5' - 145 total inferred (45 bar + 50 per side, unconfirmed)"
+  },
+  {
+   "date": "2026-12-05",
+   "exercise": "Decline bench press",
+   "sets": 1,
+   "reps": 2,
+   "weight_lb": 155,
+   "note": "'55x2' - 155 total inferred (45 bar + 55 per side, unconfirmed)"
   }
  ],
  "sessions": [
@@ -229,7 +253,7 @@
    "summary": "chest day (in progress)",
    "source": "his report",
    "note": "Swim lesson 30 min first (cardio, unlinked per rules). Then incline press. 'Wdyt' - he asked for a read.",
-   "his_notes": "Sw lesson 30 mins. Then - slight incline press - one notch up that is - 10 reps of 60x2; 10 reps of 65x2 - with breaks between reps (verbatim)",
+   "his_notes": "Sw lesson 30 mins. Then - slight incline press - one notch up that is - 10 reps of 60x2; 10 reps of 65x2 - with breaks between reps (verbatim) ; Then I did decline bench press 45 bar - and then plates 45x13; 50x5; 55x2 (verbatim)",
    "exercises": [
     {
      "name": "Swim lesson",
@@ -241,6 +265,12 @@
      "reported": "10 reps of 60x2; 10 reps of 65x2, breaks between reps (verbatim; 'x2' = two dumbbells = one set each, he clarified)",
      "in_log": true,
      "exercise": "Incline dumbbell press"
+    },
+    {
+     "name": "decline bench press",
+     "reported": "45 bar warmup, then plates 45x13; 50x5; 55x2 (verbatim; totals inferred as bar + per-side plates, unconfirmed)",
+     "in_log": true,
+     "exercise": "Decline bench press"
     }
    ]
   }
