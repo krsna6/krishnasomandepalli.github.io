@@ -250,10 +250,10 @@
   {
    "date": "2026-12-05",
    "kind": "strength",
-   "summary": "chest day (in progress)",
+   "summary": "chest day (lifting done per his words; awaiting watch summary)",
    "source": "his report",
    "note": "Swim lesson 30 min first (cardio, unlinked per rules). Then incline press. 'Wdyt' - he asked for a read.",
-   "his_notes": "Sw lesson 30 mins. Then - slight incline press - one notch up that is - 10 reps of 60x2; 10 reps of 65x2 - with breaks between reps (verbatim) ; Then I did decline bench press 45 bar - and then plates 45x13; 50x5; 55x2 (verbatim) ; Alternating side cable exercises. Diagonal pulldowns targeting chest - idk the name - 20 reps total each side - notch was at 15 and then 20. Then diagonal pulls to target lower chest - idk the exact name - 20 reps total each side - 15 for 10 and then 20 (all verbatim)",
+   "his_notes": "Sw lesson 30 mins. Then - slight incline press - one notch up that is - 10 reps of 60x2; 10 reps of 65x2 - with breaks between reps (verbatim) ; Then I did decline bench press 45 bar - and then plates 45x13; 50x5; 55x2 (verbatim) ; Alternating side cable exercises. Diagonal pulldowns targeting chest - idk the name - 20 reps total each side - notch was at 15 and then 20. Then diagonal pulls to target lower chest - idk the exact name - 20 reps total each side - 15 for 10 and then 20 (all verbatim) ; Wrapped up with incline dumbbells but targeting upper upper chest - kinda low - 15 reps - 70lb total. Then cable ext standing machine flys - to failure pretty low ie 15 on each side notch (all verbatim)",
    "exercises": [
     {
      "name": "Swim lesson",
@@ -284,6 +284,19 @@
      "reported": "alternating sides, 20 reps total each side; '15 for 10 and then 20' (verbatim - likely notch 15 for 10 reps then notch 20, unconfirmed)",
      "in_log": false,
      "missing": "movement name (no clear map match; could also be high-to-low crossover - left unlinked); notch units; what '15 for 10 and then 20' means exactly"
+    },
+    {
+     "name": "incline dumbbells targeting upper upper chest, kinda low",
+     "reported": "15 reps, '70lb total' (verbatim - 'total' could mean both hands combined (35 each) or a slip for per hand; never guessed, weight unrecorded)",
+     "in_log": false,
+     "exercise": "Incline dumbbell press",
+     "missing": "what '70lb total' means"
+    },
+    {
+     "name": "cable ext standing machine flys",
+     "reported": "to failure, pretty low notch, 15 on each side (verbatim; notch number unstated)",
+     "in_log": false,
+     "missing": "'standing cable' vs 'machine fly' contradicts (map's Machine fly is seated) - left unlinked; notch number"
     }
    ]
   }
