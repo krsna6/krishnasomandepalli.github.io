@@ -253,7 +253,7 @@
    "summary": "chest day (in progress)",
    "source": "his report",
    "note": "Swim lesson 30 min first (cardio, unlinked per rules). Then incline press. 'Wdyt' - he asked for a read.",
-   "his_notes": "Sw lesson 30 mins. Then - slight incline press - one notch up that is - 10 reps of 60x2; 10 reps of 65x2 - with breaks between reps (verbatim) ; Then I did decline bench press 45 bar - and then plates 45x13; 50x5; 55x2 (verbatim)",
+   "his_notes": "Sw lesson 30 mins. Then - slight incline press - one notch up that is - 10 reps of 60x2; 10 reps of 65x2 - with breaks between reps (verbatim) ; Then I did decline bench press 45 bar - and then plates 45x13; 50x5; 55x2 (verbatim) ; Alternating side cable exercises. Diagonal pulldowns targeting chest - idk the name - 20 reps total each side - notch was at 15 and then 20. Then diagonal pulls to target lower chest - idk the exact name - 20 reps total each side - 15 for 10 and then 20 (all verbatim)",
    "exercises": [
     {
      "name": "Swim lesson",
@@ -271,6 +271,19 @@
      "reported": "45 bar warmup, then plates 45x13; 50x5; 55x2 (verbatim; totals inferred as bar + per-side plates, unconfirmed)",
      "in_log": true,
      "exercise": "Decline bench press"
+    },
+    {
+     "name": "Diagonal pulldowns targeting chest (name unknown)",
+     "reported": "alternating sides, 20 reps total each side, notch 15 then 20 (notch units, diary-only)",
+     "in_log": false,
+     "exercise": "High-to-low cable fly",
+     "missing": "notch units; he said 'idk the name' - linked to map alias 'diagonal pull-downs with tension', form unconfirmed"
+    },
+    {
+     "name": "Diagonal pulls targeting lower chest (exact name unknown)",
+     "reported": "alternating sides, 20 reps total each side; '15 for 10 and then 20' (verbatim - likely notch 15 for 10 reps then notch 20, unconfirmed)",
+     "in_log": false,
+     "missing": "movement name (no clear map match; could also be high-to-low crossover - left unlinked); notch units; what '15 for 10 and then 20' means exactly"
     }
    ]
   }
