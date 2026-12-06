@@ -299,6 +299,17 @@
      "missing": "'standing cable' vs 'machine fly' contradicts (map's Machine fly is seated) - left unlinked; notch number"
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "strength",
+   "summary": "workout (no lifts reported)",
+   "source": "Apple Watch photo",
+   "duration": "74:24.87",
+   "active_cal": 351,
+   "total_cal": 452,
+   "note": "He sent only the watch photo, no lift report. HR 126 at photo moment (~1:49 watch time). Kind assumed strength from the workout icon; muscle groups unknown - do not label a body part without his report.",
+   "his_notes": "(no text with the watch photo)"
   }
  ]
 }
