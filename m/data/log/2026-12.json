@@ -114,6 +114,49 @@
    "reps": 2,
    "weight_lb": 155,
    "note": "'55x2' - 155 total inferred (45 bar + 55 per side, unconfirmed)"
+  },
+  {
+   "date": "2026-12-06",
+   "exercise": "Sitting lateral raises",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 20,
+   "note": "warmup, per hand (his Final Shoulder Log)"
+  },
+  {
+   "date": "2026-12-06",
+   "exercise": "Sitting lateral raises",
+   "sets": 1,
+   "reps": 20,
+   "weight_lb": 25,
+   "note": "per hand, each arm (his Final Shoulder Log)"
+  },
+  {
+   "date": "2026-12-06",
+   "exercise": "Bent-over alternating dumbbell lateral raises",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 30,
+   "unmapped": true,
+   "note": "Athlean-X style, per hand, each arm (his words); likely rear-delt work but he wrote 'lateral raises' - left unmapped, candidate Rear delt fly"
+  },
+  {
+   "date": "2026-12-06",
+   "exercise": "Bent-over alternating dumbbell lateral raises",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 32.5,
+   "unmapped": true,
+   "note": "per hand, each arm"
+  },
+  {
+   "date": "2026-12-06",
+   "exercise": "Bent-over alternating dumbbell lateral raises",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 35,
+   "unmapped": true,
+   "note": "per hand, each arm"
   }
  ],
  "sessions": [
@@ -303,13 +346,39 @@
   {
    "date": "2026-12-06",
    "kind": "strength",
-   "summary": "workout (no lifts reported)",
-   "source": "Apple Watch photo",
+   "summary": "shoulder day",
+   "source": "his report + Apple Watch photo",
    "duration": "74:24.87",
    "active_cal": 351,
    "total_cal": 452,
-   "note": "He sent only the watch photo, no lift report. HR 126 at photo moment (~1:49 watch time). Kind assumed strength from the workout icon; muscle groups unknown - do not label a body part without his report.",
-   "his_notes": "(no text with the watch photo)"
+   "note": "Watch: 74:24.87, 351 active, 452 total, HR 126 at photo moment. He added: 'I think active workout was -20mins' (verbatim) - his estimate that true active time was about 20 min less than the watch; recorded as his note, watch duration unchanged. No pressing this session, all raises and pulls.",
+   "his_notes": "Final Shoulder Log - December 6. Seated Dumbbell Lateral Raises: warm-up 20 lbs x 10 reps (each arm); Set 1: 25 lbs x 20 reps (each arm). Bent-Over Alternating Dumbbell Lateral Raises (Athlean-X style): 30 lbs x 10; 32.5 lbs x 10; 35 lbs x 10 (each arm). Cable Rear Lateral Raises: notch 10 x 10; notch 15 x 10 (each arm). Cable Face Pulls: notch 25 x 10; notch 30 x 10; notch 35 x 10; notch 42.5 x 10. 'I think active workout was -20mins' (verbatim)",
+   "exercises": [
+    {
+     "name": "Seated Dumbbell Lateral Raises",
+     "reported": "warm-up 20x10, then 25x20, each arm (per hand)",
+     "in_log": true,
+     "exercise": "Sitting lateral raises"
+    },
+    {
+     "name": "Bent-Over Alternating Dumbbell Lateral Raises (Athlean-X style)",
+     "reported": "30x10; 32.5x10; 35x10, each arm",
+     "in_log": true,
+     "missing": "not in map by this name; logged unmapped, candidate Rear delt fly"
+    },
+    {
+     "name": "Cable Rear Lateral Raises",
+     "reported": "notch 10x10; notch 15x10, each arm (notch units, diary-only)",
+     "in_log": false,
+     "exercise": "Rear delt fly"
+    },
+    {
+     "name": "Cable Face Pulls",
+     "reported": "notch 25x10; 30x10; 35x10; 42.5x10 (notch units, diary-only)",
+     "in_log": false,
+     "exercise": "Face pull"
+    }
+   ]
   }
  ]
 }
