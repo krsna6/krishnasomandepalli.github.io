@@ -379,6 +379,17 @@
      "exercise": "Face pull"
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "strength",
+   "summary": "arms day",
+   "source": "his report + Apple Watch photo",
+   "duration": "85:48.34",
+   "active_cal": 564,
+   "total_cal": 680,
+   "note": "Watch photo at 1:03 watch time (photo moment), HR 137. He designated it arms day; lift details to follow. Dec 7 and Dec 8 were both rest days (his words 'yest was rest too').",
+   "his_notes": "Arms day - yest was rest too (verbatim)"
   }
  ]
 }
