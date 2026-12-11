@@ -182,6 +182,14 @@
    "weight_lb": 80,
    "unmapped": true,
    "note": "'10 reps so far'; 80 lb plate PER SIDE (tracked per side, not summed); machine's 'start 45lb' label kept as base resistance, not added (its meaning unconfirmed, his words kept)"
+  },
+  {
+   "date": "2026-12-11",
+   "exercise": "Leg press",
+   "sets": 1,
+   "reps": 20,
+   "weight_lb": 90,
+   "note": "angled leg press machine; 90 lb plate PER SIDE (tracked per side, sled/base not summed, per convention); 20 done, 'going to go for 25' is plan only"
   }
  ],
  "sessions": [
@@ -422,7 +430,7 @@
    "summary": "leg day (in progress)",
    "source": "his report",
    "note": "First leg day since Dec 4. He reports in order; more to follow.",
-   "his_notes": "Leg day today - starting off alternating Bulgarians leaning forward a bit like last time to hit glutes - 10 reps of 50lb so far (verbatim) ; Add to that 52.5x3 (verbatim) ; Make that 7 so far ; I plan to doing 3 more so it'll be 10 reps each for 50 and 52.5 (all verbatim) ; I hit 10 on 52.5 too (verbatim) ; he took his 'own sweet time' for these reps (verbatim) - 10 total with breaks, not straight ; Next hammer strength glute drive machine - it says start 45lb on the machine no exactly sure what that means but I added 80lb plate on each side - 10 reps so far (verbatim)",
+   "his_notes": "Leg day today - starting off alternating Bulgarians leaning forward a bit like last time to hit glutes - 10 reps of 50lb so far (verbatim) ; Add to that 52.5x3 (verbatim) ; Make that 7 so far ; I plan to doing 3 more so it'll be 10 reps each for 50 and 52.5 (all verbatim) ; I hit 10 on 52.5 too (verbatim) ; he took his 'own sweet time' for these reps (verbatim) - 10 total with breaks, not straight ; Next hammer strength glute drive machine - it says start 45lb on the machine no exactly sure what that means but I added 80lb plate on each side - 10 reps so far (verbatim) ; Angled leg press - 90lb plate each side 20 reps going to go for 25 (verbatim)",
    "exercises": [
     {
      "name": "alternating Bulgarians leaning forward",
@@ -435,6 +443,12 @@
      "reported": "80 lb plate per side x10 so far; machine label 'start 45lb' base resistance kept separately, not summed (verbatim his words; label meaning unconfirmed)",
      "in_log": true,
      "missing": "what the machine's 'start 45lb' label means (base resistance vs something else); map has only barbell Hip thrusts"
+    },
+    {
+     "name": "Angled leg press",
+     "reported": "90 lb plate each side x20 done, plans 25 (verbatim; per side, base not summed)",
+     "in_log": true,
+     "exercise": "Leg press"
     }
    ]
   }
