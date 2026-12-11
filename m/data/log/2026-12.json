@@ -179,9 +179,9 @@
    "exercise": "Hammer Strength glute drive",
    "sets": 1,
    "reps": 10,
-   "weight_lb": 205,
+   "weight_lb": 80,
    "unmapped": true,
-   "note": "'10 reps so far'; 205 inferred: machine labeled 'start 45lb' + 80 plate each side (his words, label meaning unconfirmed). Machine hip-thrust variant; map has barbell Hip thrusts only - unmapped"
+   "note": "'10 reps so far'; 80 lb plate PER SIDE (tracked per side, not summed); machine's 'start 45lb' label kept as base resistance, not added (its meaning unconfirmed, his words kept)"
   }
  ],
  "sessions": [
@@ -432,7 +432,7 @@
     },
     {
      "name": "hammer strength glute drive machine",
-     "reported": "machine labeled 'start 45lb' + 80 lb plate each side, 10 reps so far (verbatim; 205 total inferred, unconfirmed)",
+     "reported": "80 lb plate per side x10 so far; machine label 'start 45lb' base resistance kept separately, not summed (verbatim his words; label meaning unconfirmed)",
      "in_log": true,
      "missing": "what the machine's 'start 45lb' label means (base resistance vs something else); map has only barbell Hip thrusts"
     }
