@@ -190,6 +190,24 @@
    "reps": 25,
    "weight_lb": 90,
    "note": "angled leg press machine; 90 lb plate PER SIDE (per-side convention, base not summed); 20 first reported, '25 done' confirmed - 25 total"
+  },
+  {
+   "date": "2026-12-11",
+   "exercise": "Plate-loaded kneeling leg curl",
+   "sets": 1,
+   "reps": 5,
+   "weight_lb": 25,
+   "unmapped": true,
+   "note": "25 lb plate per side x5, alternating (his table); leg curl not in map"
+  },
+  {
+   "date": "2026-12-11",
+   "exercise": "Plate-loaded kneeling leg curl",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 30,
+   "unmapped": true,
+   "note": "30 lb plate per side x10, alternating (his table)"
   }
  ],
  "sessions": [
@@ -430,7 +448,7 @@
    "summary": "leg day (in progress)",
    "source": "his report",
    "note": "First leg day since Dec 4. He reports in order; more to follow.",
-   "his_notes": "Leg day today - starting off alternating Bulgarians leaning forward a bit like last time to hit glutes - 10 reps of 50lb so far (verbatim) ; Add to that 52.5x3 (verbatim) ; Make that 7 so far ; I plan to doing 3 more so it'll be 10 reps each for 50 and 52.5 (all verbatim) ; I hit 10 on 52.5 too (verbatim) ; he took his 'own sweet time' for these reps (verbatim) - 10 total with breaks, not straight ; Next hammer strength glute drive machine - it says start 45lb on the machine no exactly sure what that means but I added 80lb plate on each side - 10 reps so far (verbatim) ; Angled leg press - 90lb plate each side 20 reps going to go for 25 (verbatim) ; 25 done (verbatim)",
+   "his_notes": "Leg day today - starting off alternating Bulgarians leaning forward a bit like last time to hit glutes - 10 reps of 50lb so far (verbatim) ; Add to that 52.5x3 (verbatim) ; Make that 7 so far ; I plan to doing 3 more so it'll be 10 reps each for 50 and 52.5 (all verbatim) ; I hit 10 on 52.5 too (verbatim) ; he took his 'own sweet time' for these reps (verbatim) - 10 total with breaks, not straight ; Next hammer strength glute drive machine - it says start 45lb on the machine no exactly sure what that means but I added 80lb plate on each side - 10 reps so far (verbatim) ; Angled leg press - 90lb plate each side 20 reps going to go for 25 (verbatim) ; 25 done (verbatim) ; then his table: Plate-loaded kneeling leg curl 25 lb -> 30 lb per side, 5, 10 (alternating), hamstrings ; Weighted leg raises notch 100, 30 total ; Hip abduction & adduction notch 115 -> 130, 10, 20 each ; Machine ab pulldowns notch 72.5 -> 80 -> 87.5 (reps not given) (table kept verbatim in structure)",
    "exercises": [
     {
      "name": "alternating Bulgarians leaning forward",
@@ -449,6 +467,30 @@
      "reported": "90 lb plate each side x25 total (20 first, then '25 done' confirmed)",
      "in_log": true,
      "exercise": "Leg press"
+    },
+    {
+     "name": "Plate-loaded kneeling leg curl",
+     "reported": "25 lb -> 30 lb per side, 5 then 10 alternating (lb stated, per-side convention)",
+     "in_log": true,
+     "missing": "leg curl not in the exercise map"
+    },
+    {
+     "name": "Weighted leg raises",
+     "reported": "notch 100, 30 total (notch units, diary-only; form/machine unstated)",
+     "in_log": false
+    },
+    {
+     "name": "Hip abduction & adduction",
+     "reported": "notch 115 -> 130, 10 then 20 each (notch units, diary-only)",
+     "in_log": false,
+     "exercise": "Hip abduction machine"
+    },
+    {
+     "name": "Machine ab pulldowns",
+     "reported": "notch 72.5 -> 80 -> 87.5, reps not given (asked)",
+     "in_log": false,
+     "exercise": "Cable crunch",
+     "missing": "reps at each notch"
     }
    ]
   }
