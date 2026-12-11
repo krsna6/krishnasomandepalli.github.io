@@ -165,6 +165,14 @@
    "reps": 10,
    "weight_lb": 50,
    "note": "alternating legs, leaning forward to hit glutes (his words); weight per hand; 10 reps 'so far' - session in progress"
+  },
+  {
+   "date": "2026-12-11",
+   "exercise": "Bulgarian split squat",
+   "sets": 1,
+   "reps": 3,
+   "weight_lb": 52.5,
+   "note": "per hand, alternating, forward lean for glutes (his words); 'Add to that 52.5x3' verbatim"
   }
  ],
  "sessions": [
@@ -405,11 +413,11 @@
    "summary": "leg day (in progress)",
    "source": "his report",
    "note": "First leg day since Dec 4. He reports in order; more to follow.",
-   "his_notes": "Leg day today - starting off alternating Bulgarians leaning forward a bit like last time to hit glutes - 10 reps of 50lb so far (verbatim)",
+   "his_notes": "Leg day today - starting off alternating Bulgarians leaning forward a bit like last time to hit glutes - 10 reps of 50lb so far (verbatim) ; Add to that 52.5x3 (verbatim)",
    "exercises": [
     {
      "name": "alternating Bulgarians leaning forward",
-     "reported": "50 lb x10 'so far', leaning forward to hit glutes (verbatim; per hand per his convention)",
+     "reported": "50 lb x10 'so far', leaning forward to hit glutes (verbatim; per hand per his convention) ; then 52.5x3",
      "in_log": true,
      "exercise": "Bulgarian split squat"
     }
