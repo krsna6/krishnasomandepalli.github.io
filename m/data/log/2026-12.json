@@ -208,6 +208,22 @@
    "weight_lb": 30,
    "unmapped": true,
    "note": "30 lb plate per side x10, alternating (his table)"
+  },
+  {
+   "date": "2026-12-12",
+   "exercise": "Dips",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 35,
+   "note": "wide grip targeting chest (his words); 35 lb plate, position unstated; 'so far' - session in progress"
+  },
+  {
+   "date": "2026-12-12",
+   "exercise": "Dips",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 45,
+   "note": "wide grip targeting chest (his words); 45 lb plate, position unstated"
   }
  ],
  "sessions": [
@@ -495,6 +511,22 @@
    "duration": "1:42:52",
    "active_cal": 565,
    "total_cal": 703
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "strength",
+   "summary": "chest day (in progress)",
+   "source": "his report",
+   "note": "Opened with weighted chest dips. He reports in order; more to follow.",
+   "his_notes": "Today - so far weighted dips - kind of wide grip but try target chest - 35 plate 10 reps - 45 10 reps (verbatim)",
+   "exercises": [
+    {
+     "name": "weighted dips, wide grip targeting chest",
+     "reported": "35 plate x10; 45 x10 (verbatim; plate position unstated)",
+     "in_log": true,
+     "exercise": "Dips"
+    }
+   ]
   }
  ]
 }
