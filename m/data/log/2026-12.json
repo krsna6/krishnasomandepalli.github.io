@@ -221,9 +221,17 @@
    "date": "2026-12-12",
    "exercise": "Dips",
    "sets": 1,
-   "reps": 10,
+   "reps": 11,
    "weight_lb": 45,
-   "note": "wide grip targeting chest (his words); 45 lb plate, position unstated"
+   "note": "wide grip targeting chest; 45 lb plate, position unstated; 11 reps TO FAILURE (his session breakdown supersedes the mid-session 10)"
+  },
+  {
+   "date": "2026-12-12",
+   "exercise": "Incline dumbbell press",
+   "sets": 1,
+   "reps": 15,
+   "weight_lb": 60,
+   "note": "low incline, per hand, 15 REST-PAUSE reps (his words) - compare as rest-pause, not straight"
   }
  ],
  "sessions": [
@@ -515,16 +523,34 @@
   {
    "date": "2026-12-12",
    "kind": "strength",
-   "summary": "chest day (in progress)",
+   "summary": "chest day",
    "source": "his report",
-   "note": "Opened with weighted chest dips. He reports in order; more to follow.",
-   "his_notes": "Today - so far weighted dips - kind of wide grip but try target chest - 35 plate 10 reps - 45 10 reps (verbatim)",
+   "note": "His 'Full Session Breakdown & Takeaways' is the close-out; no watch summary received, duration/calories unrecorded.",
+   "his_notes": "Today - so far weighted dips - kind of wide grip but try target chest - 35 plate 10 reps - 45 10 reps (verbatim) ; Full Session Breakdown & Takeaways: Weighted Dips (35 lbs x 10, 45 lbs x 11 to failure) ; Low-Incline Dumbbell Press (60 lbs/hand x 15 rest-pause reps) ; Hammer Strength Iso-Lateral Press (55 lbs/side x 10-12 reps) ; Wide Cable Flys (notch 10 x 10, notch 15 x 10, notch 17.5 x 5 to failure) (verbatim)",
    "exercises": [
     {
      "name": "weighted dips, wide grip targeting chest",
-     "reported": "35 plate x10; 45 x10 (verbatim; plate position unstated)",
+     "reported": "35 plate x10; 45 x11 to failure (final breakdown; position unstated)",
      "in_log": true,
      "exercise": "Dips"
+    },
+    {
+     "name": "Low-Incline Dumbbell Press",
+     "reported": "60 lb/hand x15 rest-pause reps",
+     "in_log": true,
+     "exercise": "Incline dumbbell press"
+    },
+    {
+     "name": "Hammer Strength Iso-Lateral Press",
+     "reported": "55 lb/side x10-12 reps (range - exact reps not pinned; plate-loaded machine, per-side convention)",
+     "in_log": false,
+     "missing": "machine chest press not in map; exact reps (10-12 range)"
+    },
+    {
+     "name": "Wide Cable Flys",
+     "reported": "notch 10x10; 15x10; 17.5x5 to failure (notch units, diary-only; 'reverse drop-set' his takeaway)",
+     "in_log": false,
+     "missing": "no clean map match for wide cable fly"
     }
    ]
   }
