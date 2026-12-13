@@ -232,6 +232,14 @@
    "reps": 15,
    "weight_lb": 60,
    "note": "low incline, per hand, 15 REST-PAUSE reps (his words) - compare as rest-pause, not straight"
+  },
+  {
+   "date": "2026-12-13",
+   "exercise": "Barbell row",
+   "sets": 1,
+   "reps": 25,
+   "weight_lb": 90,
+   "note": "close grip, bent-over, with hold (his words); 25 total reps"
   }
  ],
  "sessions": [
@@ -551,6 +559,70 @@
      "reported": "notch 10x10; 15x10; 17.5x5 to failure (notch units, diary-only; 'reverse drop-set' his takeaway)",
      "in_log": false,
      "missing": "no clean map match for wide cable fly"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "strength",
+   "summary": "back day",
+   "source": "his report",
+   "note": "His 'clean summary in standard terminology' is the close-out; no watch summary, duration/calories unrecorded. CAUTION: several loads he wrote as lbs match notch progressions from prior days on the same machines (25/35/42.5, 70/85/110, 72.5/85/110, 72.5/80/87.5) - kept diary-only, units unconfirmed.",
+   "his_notes": "Back today. His clean summary verbatim: Weighted Wide-Grip Pull-Ups (with neck chain) 20 total reps (rest-pause) ; Standing Straight-Arm Cable Lat Pulldowns 3x10 (25, 35, 42.5) ; Seated Cable Rows with isometric pause 3x10 (70, 85, 110) ; Wide-Grip Lat Pulldowns 3x10 (72.5, 85, 110) ; Close-Grip Bent-Over Barbell Rows with hold 25 total @ 90 lbs ; Chest-Supported Plate-Loaded Row 1x15 @ 80 ; Seated Single-Arm Plate-Loaded Row 1x15 per arm @ 70 ; Close-Grip Lat Pulldowns light finisher ; Alternating V-Ups/Jackknives ('swing and folds') 50 total ; Kneeling Cable Crunch/Machine Ab Pulldowns 3x10 (72.5, 80, 87.5)",
+   "exercises": [
+    {
+     "name": "Weighted Wide-Grip Pull-Ups (neck chain)",
+     "reported": "20 total reps, accumulated rest-pause; chain weight NOT stated",
+     "in_log": false,
+     "exercise": "Pull-up",
+     "missing": "added weight (first weighted pull-ups he's logged; prior were bodyweight)"
+    },
+    {
+     "name": "Standing Straight-Arm Cable Lat Pulldowns",
+     "reported": "3x10 at 25, 35, 42.5 (he wrote lbs; matches Dec 2 notch values, units unconfirmed)",
+     "in_log": false
+    },
+    {
+     "name": "Seated Cable Rows (isometric pause)",
+     "reported": "3x10 at 70, 85, 110 (units unconfirmed, matches notch pattern)",
+     "in_log": false
+    },
+    {
+     "name": "Wide-Grip Lat Pulldowns",
+     "reported": "3x10 at 72.5, 85, 110 (units unconfirmed)",
+     "in_log": false
+    },
+    {
+     "name": "Close-Grip Bent-Over Barbell Rows (with hold)",
+     "reported": "25 total @ 90 lb",
+     "in_log": true,
+     "exercise": "Barbell row"
+    },
+    {
+     "name": "Chest-Supported Plate-Loaded Row",
+     "reported": "1x15 @ 80 (plate-loaded; not in map - same unnamed row as Nov 22/30)",
+     "in_log": false
+    },
+    {
+     "name": "Seated Single-Arm Plate-Loaded Row",
+     "reported": "1x15 per arm @ 70 (not in map)",
+     "in_log": false
+    },
+    {
+     "name": "Close-Grip Lat Pulldowns (lower-lat finisher)",
+     "reported": "light finisher set, no numbers",
+     "in_log": false
+    },
+    {
+     "name": "Alternating V-Ups / Jackknives ('swing and folds')",
+     "reported": "50 total reps (not in map)",
+     "in_log": false
+    },
+    {
+     "name": "Kneeling Cable Crunch / Machine Ab Pulldowns",
+     "reported": "3x10 at 72.5, 80, 87.5 (matches Dec 11 notch values; units unconfirmed)",
+     "in_log": false,
+     "exercise": "Cable crunch"
     }
    ]
   }
