@@ -625,6 +625,24 @@
      "exercise": "Cable crunch"
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "strength",
+   "summary": "abs - 6 Pack Promise app",
+   "source": "his report",
+   "his_notes": "He completed a workout with the 6-Pack Promise app (his iMessage, Dec 15 morning). Completion only: no duration, level, movements, or watch numbers shared. Context from Nov 10: this AthleanX abs app is his usual pre-workout warmup, ~5-8 min at level 4 then. Yesterday he said 'Shoulders tomo' - a plan, not logged work; fold a shoulders session into this day only if he reports one.",
+   "exercises": [
+    {
+     "name": "6 Pack Promise app workout (AthleanX abs)",
+     "reported": "workout completed; no numbers",
+     "in_log": false,
+     "missing": "duration, app level, movements, calories",
+     "groups": [
+      "Abs"
+     ]
+    }
+   ]
   }
  ]
 }
