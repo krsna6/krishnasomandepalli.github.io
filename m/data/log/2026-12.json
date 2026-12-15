@@ -240,6 +240,67 @@
    "reps": 25,
    "weight_lb": 90,
    "note": "close grip, bent-over, with hold (his words); 25 total reps"
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Alternating Standing Dumbbell Press",
+   "sets": 1,
+   "reps": 5,
+   "weight_lb": 50,
+   "note": "Alternating; rep scope not specified. 45 lb x 15 warm-up / volume is diary-only.",
+   "unmapped": true
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Sitting lateral raises",
+   "sets": 2,
+   "reps": [
+    10,
+    10
+   ],
+   "weight_lb": [
+    25,
+    27.5
+   ],
+   "note": "Controlled; second set was the top set."
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Bent-Over Standing Lateral Raises",
+   "sets": 2,
+   "reps": [
+    10,
+    10
+   ],
+   "weight_lb": [
+    32.5,
+    37.5
+   ],
+   "note": "Per arm; kept unmapped as with the similar Dec 6 bent-over variation.",
+   "unmapped": true
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Lean-Away Alternating Lateral Raises",
+   "sets": 1,
+   "reps": 20,
+   "weight_lb": 15,
+   "note": "Alternating; rep scope not specified. Controlled finisher.",
+   "unmapped": true
+  },
+  {
+   "date": "2026-12-15",
+   "exercise": "Shrugs",
+   "sets": 2,
+   "reps": [
+    10,
+    9
+   ],
+   "weight_lb": [
+    65,
+    75
+   ],
+   "note": "Per hand. Multi-second peak hold on the 65 lb set; heavy top set at 75 lb."
   }
  ],
  "sessions": [
@@ -629,9 +690,9 @@
   {
    "date": "2026-12-15",
    "kind": "strength",
-   "summary": "abs - 6 Pack Promise app",
+   "summary": "Shoulders, traps, and 6-Pack Promise abs",
    "source": "his report",
-   "his_notes": "He completed a workout with the 6-Pack Promise app (his iMessage, Dec 15 morning). Completion only: no duration, level, movements, or watch numbers shared. Context from Nov 10: this AthleanX abs app is his usual pre-workout warmup, ~5-8 min at level 4 then. Yesterday he said 'Shoulders tomo' - a plan, not logged work; fold a shoulders session into this day only if he reports one.",
+   "his_notes": "Completed the 6-Pack Promise app workout; app level, duration and individual movements not reported. Final shoulder and trap recap follows. PR labels in the exercise notes are from the submitted recap.",
    "exercises": [
     {
      "name": "6 Pack Promise app workout (AthleanX abs)",
@@ -641,8 +702,45 @@
      "groups": [
       "Abs"
      ]
+    },
+    {
+     "name": "Alternating Standing Dumbbell Press",
+     "reported": "1 x 15 at 45 lb, warm-up / volume; 1 x 5 at 50 lb, top set (marked matched PR).",
+     "in_log": true
+    },
+    {
+     "name": "Seated Dumbbell Lateral Raises",
+     "reported": "1 x 10 at 25 lb controlled; 1 x 10 at 27.5 lb, controlled top set.",
+     "in_log": true,
+     "exercise": "Sitting lateral raises"
+    },
+    {
+     "name": "Bent-Over Standing Lateral Raises",
+     "reported": "1 x 10 per arm at 32.5 lb; 1 x 10 per arm at 37.5 lb (marked new PR).",
+     "in_log": true
+    },
+    {
+     "name": "Behind-the-Back Cable Lateral Raises",
+     "reported": "1 x 10 at notch 15, constant bottom tension; 1 x 4 at notch 17.5, heavy top set.",
+     "in_log": false,
+     "missing": "load in pounds; no matching cable variation in map",
+     "groups": [
+      "Side delts"
+     ]
+    },
+    {
+     "name": "Lean-Away Alternating Lateral Raises",
+     "reported": "1 x 20 at 15 lb, controlled finisher.",
+     "in_log": true
+    },
+    {
+     "name": "Dumbbell Shrugs",
+     "reported": "1 x 10 at 65 lb per hand, multi-second peak hold; 1 x 9 at 75 lb per hand, heavy top set.",
+     "in_log": true,
+     "exercise": "Shrugs"
     }
-   ]
+   ],
+   "note": "Session complete per his final shoulder and trap recap. No watch summary, duration or calories reported."
   }
  ]
 }
