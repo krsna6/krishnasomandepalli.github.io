@@ -301,6 +301,46 @@
     75
    ],
    "note": "Per hand. Multi-second peak hold on the 65 lb set; heavy top set at 75 lb."
+  },
+  {
+   "date": "2026-12-17",
+   "exercise": "Machine Preacher Curl",
+   "sets": 1,
+   "reps": 10,
+   "weight_lb": 60,
+   "note": "Reported significant arm tightness.",
+   "unmapped": true
+  },
+  {
+   "date": "2026-12-17",
+   "exercise": "Seated Hammer Curl (Lateral Focus)",
+   "sets": 2,
+   "reps": [
+    15,
+    15
+   ],
+   "weight_lb": [
+    27.5,
+    30
+   ],
+   "note": "15 per arm per set; alternating, lateral focus.",
+   "unmapped": true
+  },
+  {
+   "date": "2026-12-17",
+   "exercise": "Bench press",
+   "sets": 3,
+   "reps": [
+    15,
+    15,
+    15
+   ],
+   "weight_lb": [
+    45,
+    95,
+    115
+   ],
+   "note": "Close grip for triceps. Loads are total; 45 lb bar, then 25 and 35 lb plates per side."
   }
  ],
  "sessions": [
@@ -741,6 +781,57 @@
     }
    ],
    "note": "Session complete per his final shoulder and trap recap. No watch summary, duration or calories reported."
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "strength",
+   "summary": "arms day",
+   "source": "his report",
+   "note": "Session complete per his workout recap. No final watch summary; duration and calories unrecorded.",
+   "his_notes": "Alternated biceps and triceps. Reported significant biceps tightness on machine preacher curls and stopped heavy stretch work after single-arm preacher curls, switching to hammers and Zottman curls. His recap described all three triceps heads and most elbow flexors as covered, with deep long-head biceps stretch work skipped; coverage was an estimate, not measured.",
+   "exercises": [
+    {
+     "name": "Machine Preacher Curl",
+     "reported": "1 x 10 at 60 lb; significant arm tightness.",
+     "in_log": true
+    },
+    {
+     "name": "Alternating Single-Arm Preacher Curl",
+     "reported": "1 x 6–8 per arm at 30 lb; stopped heavy stretch work after this.",
+     "in_log": false,
+     "missing": "Exact reps not reported; range retained."
+    },
+    {
+     "name": "Seated Hammer Curl (Lateral Focus)",
+     "reported": "2 x 15 per arm at 27.5 and 30 lb, alternating arms; brachialis focus.",
+     "in_log": true
+    },
+    {
+     "name": "Alternating Zottman (Twist) Curl",
+     "reported": "3 x 5–7 per arm at 24, 27.5 and 30 lb; supinated up, slow pronated negative.",
+     "in_log": false,
+     "missing": "Exact reps not reported; range retained."
+    },
+    {
+     "name": "Close-Grip Barbell Bench Press",
+     "reported": "3 x 15 at 45 lb bar, 95 lb and 115 lb total (25 then 35 lb plates per side).",
+     "in_log": true,
+     "exercise": "Bench press"
+    },
+    {
+     "name": "Cable Tricep Pushdown",
+     "reported": "1 x 20 at notch 42.5; heavy high-rep burnout.",
+     "in_log": false,
+     "exercise": "Triceps pushdown",
+     "missing": "Notch, not pounds."
+    },
+    {
+     "name": "Overhead Cable Tricep Extension",
+     "reported": "1 x 20 at notch 30; behind-the-head long-head stretch.",
+     "in_log": false,
+     "missing": "Notch, not pounds; no matching overhead cable variation."
+    }
+   ]
   }
  ]
 }
