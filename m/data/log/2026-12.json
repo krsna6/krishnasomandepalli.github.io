@@ -341,6 +341,74 @@
     115
    ],
    "note": "Close grip for triceps. Loads are total; 45 lb bar, then 25 and 35 lb plates per side."
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Bulgarian split squat",
+   "sets": 3,
+   "reps": [
+    10,
+    3,
+    2.5
+   ],
+   "weight_lb": [
+    50,
+    55,
+    55
+   ],
+   "note": "Per hand. 50 lb cluster: 4-3-3. At 55 lb, set 2 ended at mechanical failure on the third rep; 2.5 reps as reported."
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Hip thrusts",
+   "sets": 2,
+   "reps": [
+    15,
+    15
+   ],
+   "weight_lb": [
+    135,
+    135
+   ],
+   "note": "Bilateral with isometric holds; both sets clustered 5-6-4; total weight."
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Staggered Hip Thrusts",
+   "sets": 1,
+   "reps": 12,
+   "weight_lb": 135,
+   "note": "12 per side; total weight; stopped at technical failure when lower back began taking over.",
+   "unmapped": true
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "Leg press",
+   "sets": 1,
+   "reps": 20,
+   "weight_lb": 90,
+   "note": "90 lb plates per side (180 lb plates total); base not included. Cluster 9-6-5."
+  },
+  {
+   "date": "2026-12-18",
+   "exercise": "BOSU Ball Standing Leg Raises",
+   "sets": 5,
+   "reps": [
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "weight_lb": [
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "note": "5 lb held in feet, 25 reps total.",
+   "unmapped": true
   }
  ],
  "sessions": [
@@ -830,6 +898,70 @@
      "reported": "1 x 20 at notch 30; behind-the-head long-head stretch.",
      "in_log": false,
      "missing": "Notch, not pounds; no matching overhead cable variation."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "strength",
+   "summary": "leg day and core",
+   "source": "his report",
+   "note": "Session complete per his final workout log. No final watch summary; duration and calories unrecorded.",
+   "exercises": [
+    {
+     "name": "Bulgarian Split Squats",
+     "reported": "50 lb per hand: 1 x 10 (cluster 4-3-3). 55 lb per hand: 2 sets of 3 and 2.5; mechanical failure on third rep of the second set at 55 lb.",
+     "in_log": true,
+     "exercise": "Bulgarian split squat"
+    },
+    {
+     "name": "Leg Extensions",
+     "reported": "10 each at notches 85 (build-up), 100 (working) and 115 (top set).",
+     "in_log": false,
+     "exercise": "Leg extension",
+     "missing": "Resistance in notches, not pounds."
+    },
+    {
+     "name": "Barbell Hip Thrusts",
+     "reported": "2 x 15 at 135 lb total (45 lb per side), 5-6-4 both sets; bilateral with isometric holds.",
+     "in_log": true,
+     "exercise": "Hip thrusts"
+    },
+    {
+     "name": "Staggered Hip Thrusts",
+     "reported": "1 x 12 per side at 135 lb total (45 lb per side); stopped at technical failure when lower back began taking over.",
+     "in_log": true
+    },
+    {
+     "name": "Angled Leg Press",
+     "reported": "1 x 20 at 180 lb in plates (90 lb per side), cluster 9-6-5.",
+     "in_log": true,
+     "exercise": "Leg press"
+    },
+    {
+     "name": "BOSU Ball Standing Leg Raises",
+     "reported": "5 x 5, 25 total, with 5 lb held in feet.",
+     "in_log": true
+    },
+    {
+     "name": "Hip Abduction Machine",
+     "reported": "1 x 30 at notch 130, finisher.",
+     "in_log": false,
+     "exercise": "Hip abduction machine",
+     "missing": "Resistance in notches, not pounds."
+    },
+    {
+     "name": "Hip Adduction Machine",
+     "reported": "1 x 30 at notch 130, finisher.",
+     "in_log": false,
+     "exercise": "Hip adduction machine",
+     "missing": "Resistance in notches, not pounds."
+    },
+    {
+     "name": "Lying Leg Curls",
+     "reported": "1 x 10 at notch 70; stopped at failure.",
+     "in_log": false,
+     "missing": "Resistance in notches; no matching curl variation in map."
     }
    ]
   }
